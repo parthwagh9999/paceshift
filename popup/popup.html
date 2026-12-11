@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>PaceShift</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app" style="min-height:360px">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><strong style="font-size:12px">2×</strong></div>
+        <div><h1>PaceShift</h1><span class="sub" id="siteLbl">Universal Video Speed</span></div>
+      </div>
+      <span class="pill accent tabular" id="ratePill">1.00×</span>
+    </header>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Instant Speed Presets</span>
+        <button class="btn btn-ghost" id="toggleHudBtn" style="padding:2px 8px;font-size:11px">Toggle HUD</button>
+      </div>
+      <div class="row-wrap" id="rateGrid">
+        <button class="btn" data-r="0.75">0.75×</button>
+        <button class="btn" data-r="1">1.0×</button>
+        <button class="btn" data-r="1.25">1.25×</button>
+        <button class="btn" data-r="1.5">1.5×</button>
+        <button class="btn" data-r="1.75">1.75×</button>
+        <button class="btn" data-r="2">2.0×</button>
+        <button class="btn" data-r="2.5">2.5×</button>
+      </div>
+      <div class="row" style="gap:8px;margin-top:4px">
+        <span style="font-size:11px;color:var(--muted)">0.25×</span>
+        <input type="range" id="rateSlider" min="0.25" max="4.0" step="0.05" value="1.0" style="flex:1;accent-color:var(--primary);cursor:pointer">
+        <span style="font-size:11px;color:var(--muted)">4.0×</span>
+      </div>
+    </section>
+
+    <section class="card col" style="font-size:12px;color:var(--muted)">
+      <span class="section-label" style="margin:0">Keyboard Shortcuts</span>
+      <div><strong>D / S</strong> Faster / Slower · <strong>R</strong> Toggle 1×</div>
+      <div><strong>Z / X</strong> −5s / +10s · <strong>, / .</strong> Frame Step (paused) · <strong>V</strong> Hide HUD</div>
+    </section>
+
+    <footer class="footer" style="gap:6px">
+      <button class="btn" id="resetSiteBtn" style="padding:5px 10px;font-size:11px">Reset Site to 1.0×</button>
+      <button class="btn btn-ghost" id="resetAllBtn" style="padding:5px 8px;font-size:11px">Reset All Sites</button>
+    </footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
