@@ -6,6 +6,16 @@
 
 ![PaceShift Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Video Speed Controller | 2. 1.5x Lecture Pace |
+| :---: | :---: |
+| ![1. Video Speed Controller](docs/01-overview.png)<br>_Set exact HTML5 video speeds per domain with keyboard shortcuts._ | ![2. 1.5x Lecture Pace](docs/02-action.png)<br>_Smooth playback-rate acceleration with automatic domain memory._ |
+
+| 3. 2.5x Rapid Review | 4. 1.0x Normal Reset |
+| :---: | :---: |
+| ![3. 2.5x Rapid Review](docs/03-controls.png)<br>_Quick-select presets up to 2.5x+ for fast technical walkthroughs._ | ![4. 1.0x Normal Reset](docs/04-result.png)<br>_Instant return to native 1.0x speed cleanly._ |
+
 ## Overview
 Keyboard, slider & floating-pill playback speed (0.25x-4x) and frame stepping for every HTML5 video. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -56,6 +66,10 @@ content/
   paceshift.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
